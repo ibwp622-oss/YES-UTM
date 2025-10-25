@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #ffffff;
+    }
+    img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 10px;
+    }
+  </style>
+  <script>
+    // تمہارے 6 UTM links
+    const urls = [
+      "https://search.badshahh369.top/?utm_source=Raees&utm_medium=K20&utm_campaign=K20",
+      "https://search.badshahh369.top/?utm_source=Raees&utm_medium=K50&utm_campaign=K50",
+      "https://search.badshahh369.top/?utm_source=Raees&utm_medium=K50k&utm_campaign=K50k",
+      "https://search.badshahh369.top/?utm_source=Raees&utm_medium=.pk&utm_campaign=.pk",
+      "https://search.badshahh369.top/?utm_source=Raees&utm_medium=Ab&utm_campaign=Ab",
+      "https://search.badshahh369.top/?utm_source=Raees&utm_medium=RB&utm_campaign=RB"
+    ];
+
+    // Random ek link choose karega
+    const randomUrl = urls[Math.floor(Math.random() * urls.length)];
+
+    // 0 second me redirect karega
+    window.onload = function() {
+      window.location.replace(randomUrl);
+    };
+  </script>
+</head>
+<body>
+  <img src="https://i.imgur.com/4P8xBWW.jpeg" alt="Redirect Image">
+</body>
+</html>
